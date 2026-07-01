@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "930785107258",
+    "project_id": "lvs-flutter-assignment",
+    "storage_bucket": "lvs-flutter-assignment.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:930785107258:android:2e9b51d9a6ab65b02bc403",
+        "android_client_info": {
+          "package_name": "com.example.lvs_flutter_assignment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPMYYj7gx8Mg1hw-wbNBYlnitCU8XEBqU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
